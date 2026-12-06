@@ -35,7 +35,7 @@
 | 项目 | 定位与亮点 | 在线入口 |
 | :--- | :--- | :--- |
 | **[signal-to-story](https://github.com/zhanglxun/signal-to-story)**<br><sub>星火工厂</sub> | 面向内容生产与 AI 协作的 **Content Ops 控制系统**：Supabase RLS/RPC + 出站 Agent/Video Worker + 数据库级人机审核放行机制 | [在线控制台](https://story.susense.cn/) |
-| **[claude-playbook](https://github.com/zhanglxun/claude-playbook)**<br><sub>Claude 企业实战手册</sub> | 面向企业业务与研发团队的 Claude / Claude Code 体系化实战教程，覆盖提示词工程、Projects、Skills、MCP 与子代理协作 | [在线阅读](https://zhanglxun.github.io/claude-playbook/) |
+| **[claude-playbook](https://github.com/zhanglxun/claude-playbook)**<br><sub>Claude 企业实战手册</sub> | 面向企业业务与研发团队的 Claude / Claude Code 体系化实战教程，覆盖提示词工程、Projects、Skills、MCP 与子代理协作 | [查看手册仓库](https://github.com/zhanglxun/claude-playbook) |
 | **[互联网医疗行业调研报告](https://github.com/zhanglxun/funde-report)**<br><sub>Industry Research Deck</sub> | 交互式 HTML 行业研究演示报告，系统拆解互联网医疗演进、核心业务场景与险企健康管理落地策略 | [在线预览](https://zhanglxun.github.io/funde-report/) |
 | **[ai-agent-demo](https://github.com/zhanglxun/ai-agent-demo)**<br><sub>Multi-Language Agent</sub> | Python & TypeScript 双栈 AI Agent 实现参考，展示多模型接入、工具编排与长/短期/情景记忆管理 | [查看代码](https://github.com/zhanglxun/ai-agent-demo) |
 | **[susense-website](https://github.com/zhanglxun/susense-website)**<br><sub>速睿森视官网</sub> | 以 AI 应用为核心驱动的数字化服务品牌站点，聚焦企业 AI 培训、Agent 定制开发与医疗/制造行业系统交付 | [访问官网](https://www.susense.cn/) |
